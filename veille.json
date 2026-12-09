@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yam5nR2JFdlBVa0RPZ253YkZLdld4djJPc3FXWTNvTkQwZ2htZVNvMUFkNnIxUmZ4WEp2bWxtT1ZHV3dPdDVaNFh2MmdSeEFHc281amU3aDlnTVBCenhFOVFKUG9hNWliMk85NzZ5ekN6RTVLOURUUGVGMlA4NFU?oc=5",
@@ -35,7 +35,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-08T16:59:48+00:00",
+      "verifiedAt": "2026-12-09T02:27:13+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -54,7 +54,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-08T16:59:52+00:00",
+      "verifiedAt": "2026-12-09T02:27:15+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -73,7 +73,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-08T16:59:54+00:00",
+      "verifiedAt": "2026-12-09T02:27:16+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -102,11 +102,11 @@
       "title": "Offre d'emploi Formateur anglais pour enfants (H/F) - 31 - Toulouse - 216RJNT - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyMGJ4QTM3QldFVXJfVXkyQUd0WjZlbERMbFBndHRZZHlhNTM5ajNzYldTamxwQlZQRkhQWGNSSFVRZFl4T3h4VFI0QnBxeHp6Q1Z6dUo1VzgxNm5oaWcyOGZmc1VFMzJoNjlRS0RWU0lIdDg?oc=5",
-      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-20",
       "deadline": "",
-      "isNew": true,
+      "isNew": false,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -182,7 +182,7 @@
       "location": "France",
       "publishedAt": "2026-11-18",
       "deadline": "",
-      "isNew": true,
+      "isNew": false,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -358,7 +358,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-08T16:59:56+00:00",
+      "verifiedAt": "2026-12-09T02:27:17+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -377,7 +377,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-08T16:59:58+00:00",
+      "verifiedAt": "2026-12-09T02:27:19+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -722,11 +722,30 @@
       "verifiedAt": "",
       "verifiedUrl": "",
       "verificationNote": "Vérifier la source originale."
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYb2liXzFQYk4taHltM0luemdnTC1aMklZdE9BQ281SzdFZUJNSm9BSW5haHVLc3YxX2dxWDc0U1NCS1k0YVBEdHJMcERtbkV6bFhaQUNjWFczbURWdGJCellNZnFESnBYemhKeHFnVWY1a0U?oc=5",
+      "category": "cdi",
+      "title": "Offre d'emploi Enseignant(e) d'Anglais- CAEN (14) (H/F) - 61 - Bellême - 215MVDK - France Travail",
+      "organization": "France Travail",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYb2liXzFQYk4taHltM0luemdnTC1aMklZdE9BQ281SzdFZUJNSm9BSW5haHVLc3YxX2dxWDc0U1NCS1k0YVBEdHJMcERtbkV6bFhaQUNjWFczbURWdGJCellNZnFESnBYemhKeHFnVWY1a0U?oc=5",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "location": "France",
+      "publishedAt": "2026-10-22",
+      "deadline": "",
+      "isNew": true,
+      "isOpen": true,
+      "source": "Google Actualités",
+      "publisherUrl": "https://candidat.francetravail.fr",
+      "verificationStatus": "non_verifie",
+      "verifiedAt": "",
+      "verifiedUrl": "",
+      "verificationNote": "Vérifier la source originale."
     }
   ],
   "searchStatus": {
     "feedsConfigured": 15,
-    "feedsSucceeded": 15,
+    "feedsSucceeded": 14,
     "resultsFoundThisRun": 12,
     "l3PagesChecked": 5,
     "l3StatusCounts": {
