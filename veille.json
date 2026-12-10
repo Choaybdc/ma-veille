@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yam5nR2JFdlBVa0RPZ253YkZLdld4djJPc3FXWTNvTkQwZ2htZVNvMUFkNnIxUmZ4WEp2bWxtT1ZHV3dPdDVaNFh2MmdSeEFHc281amU3aDlnTVBCenhFOVFKUG9hNWliMk85NzZ5ekN6RTVLOURUUGVGMlA4NFU?oc=5",
@@ -35,7 +35,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-09T15:18:24+00:00",
+      "verifiedAt": "2026-12-10T05:51:08+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -54,7 +54,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-09T15:18:26+00:00",
+      "verifiedAt": "2026-12-10T05:51:10+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -73,7 +73,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-09T15:18:29+00:00",
+      "verifiedAt": "2026-12-10T05:51:13+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -92,7 +92,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-09T15:18:28+00:00",
+      "verifiedAt": "2026-12-10T05:51:12+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -116,6 +116,25 @@
       "verificationNote": "Vérifier la source originale."
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VWjRHVHlhUTloUXBTOEVHc1JyNTFVb1B2STJRNWJaTzBsVERNWEZQQkxlZzgzNGQ4ZTc3MFRTa210TVJkbnZ2RTFJb0lmbEFDNUZaTERxQlVwSGIwejcwZWJQaDU3aG55UE53RFlwM0o1cUk?oc=5",
+      "category": "cdi",
+      "title": "Postuler à l'offre Enseignant(e) Anglais - Dieulefit (26) - L0422 (H/F) - France Travail",
+      "organization": "France Travail",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VWjRHVHlhUTloUXBTOEVHc1JyNTFVb1B2STJRNWJaTzBsVERNWEZQQkxlZzgzNGQ4ZTc3MFRTa210TVJkbnZ2RTFJb0lmbEFDNUZaTERxQlVwSGIwejcwZWJQaDU3aG55UE53RFlwM0o1cUk?oc=5",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "location": "France",
+      "publishedAt": "2026-11-23",
+      "deadline": "",
+      "isNew": true,
+      "isOpen": true,
+      "source": "Google Actualités",
+      "publisherUrl": "https://candidat.francetravail.fr",
+      "verificationStatus": "non_verifie",
+      "verifiedAt": "",
+      "verifiedUrl": "",
+      "verificationNote": "Vérifier la source originale."
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14UnBOYjIyTkVNZzV2TXFRVW1GX1ViZ2dTMTRBSmZTOTZCWlBMMEVQTjI5bk1NT1NIT2YtVHNyaGYwYUZuNDJNOFJxUXBOanY2RG1JOVZFUlVXQWJyZXRfaWRSLWpFaHlPZG1JMExNM2UwWjA?oc=5",
       "category": "cdi",
       "title": "Postuler à l'offre Professeur(e) d'anglais en section internationale américaine (H/F) - France Travail",
@@ -125,7 +144,7 @@
       "location": "France",
       "publishedAt": "2026-11-20",
       "deadline": "",
-      "isNew": true,
+      "isNew": false,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -173,11 +192,11 @@
       "verificationNote": "Vérifier la source originale."
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yOGh3d2dUckYyRG13bW93YWl4U282NWxTOEhQcVFBd2FnV3FORF92MmlwYTIybmtEbUVySTNCU0lseUZVdWdFdjBGemswV0h6eHBvV1dJRDVfSWNiQ3llRF9pOEVyQWNKYVVVUWdiOFlTM0U?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zMEFOWExpMnJjZFdXbnQ0bzlua0l4MktoTGdJNjE5cGRqdXFONk5VUERQY1Q2dUdBWWNZbm9XUi1zcEd6emtQQjhvN1RpVnZmWHZNOVE1ekcyM3JtSjR2VlRuZzBibmxIRzU0RGFlbWtRM1k?oc=5",
       "category": "cdi",
-      "title": "Postuler à l'offre Enseignant Anglais (H/F)-Lycée Jacques Callot/Vandoeuvre Les Nancy/54-L0422 - France Travail",
+      "title": "Professeur / Professeure d'anglais - France Travail",
       "organization": "France Travail",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yOGh3d2dUckYyRG13bW93YWl4U282NWxTOEhQcVFBd2FnV3FORF92MmlwYTIybmtEbUVySTNCU0lseUZVdWdFdjBGemswV0h6eHBvV1dJRDVfSWNiQ3llRF9pOEVyQWNKYVVVUWdiOFlTM0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zMEFOWExpMnJjZFdXbnQ0bzlua0l4MktoTGdJNjE5cGRqdXFONk5VUERQY1Q2dUdBWWNZbm9XUi1zcEd6emtQQjhvN1RpVnZmWHZNOVE1ekcyM3JtSjR2VlRuZzBibmxIRzU0RGFlbWtRM1k?oc=5",
       "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-19",
@@ -192,11 +211,11 @@
       "verificationNote": "Vérifier la source originale."
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zMEFOWExpMnJjZFdXbnQ0bzlua0l4MktoTGdJNjE5cGRqdXFONk5VUERQY1Q2dUdBWWNZbm9XUi1zcEd6emtQQjhvN1RpVnZmWHZNOVE1ekcyM3JtSjR2VlRuZzBibmxIRzU0RGFlbWtRM1k?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yOGh3d2dUckYyRG13bW93YWl4U282NWxTOEhQcVFBd2FnV3FORF92MmlwYTIybmtEbUVySTNCU0lseUZVdWdFdjBGemswV0h6eHBvV1dJRDVfSWNiQ3llRF9pOEVyQWNKYVVVUWdiOFlTM0U?oc=5",
       "category": "cdi",
-      "title": "Offre d'emploi Professeur / Professeure en Anglais (H/F) - 35 - Acigné - 216QCWX - France Travail",
+      "title": "Postuler à l'offre Enseignant Anglais (H/F)-Lycée Jacques Callot/Vandoeuvre Les Nancy/54-L0422 - France Travail",
       "organization": "France Travail",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zMEFOWExpMnJjZFdXbnQ0bzlua0l4MktoTGdJNjE5cGRqdXFONk5VUERQY1Q2dUdBWWNZbm9XUi1zcEd6emtQQjhvN1RpVnZmWHZNOVE1ekcyM3JtSjR2VlRuZzBibmxIRzU0RGFlbWtRM1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yOGh3d2dUckYyRG13bW93YWl4U282NWxTOEhQcVFBd2FnV3FORF92MmlwYTIybmtEbUVySTNCU0lseUZVdWdFdjBGemswV0h6eHBvV1dJRDVfSWNiQ3llRF9pOEVyQWNKYVVVUWdiOFlTM0U?oc=5",
       "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-19",
@@ -396,7 +415,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-09T15:18:31+00:00",
+      "verifiedAt": "2026-12-10T05:51:15+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -752,7 +771,7 @@
       "location": "France",
       "publishedAt": "2026-10-22",
       "deadline": "",
-      "isNew": true,
+      "isNew": false,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -783,8 +802,8 @@
   ],
   "searchStatus": {
     "feedsConfigured": 15,
-    "feedsSucceeded": 15,
-    "resultsFoundThisRun": 14,
+    "feedsSucceeded": 13,
+    "resultsFoundThisRun": 15,
     "l3PagesChecked": 5,
     "l3StatusCounts": {
       "source_officielle_accessible_statut_a_confirmer": 5,
