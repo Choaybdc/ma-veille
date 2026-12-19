@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yam5nR2JFdlBVa0RPZ253YkZLdld4djJPc3FXWTNvTkQwZ2htZVNvMUFkNnIxUmZ4WEp2bWxtT1ZHV3dPdDVaNFh2MmdSeEFHc281amU3aDlnTVBCenhFOVFKUG9hNWliMk85NzZ5ekN6RTVLOURUUGVGMlA4NFU?oc=5",
@@ -35,7 +35,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-18T23:55:15+00:00",
+      "verifiedAt": "2026-12-19T03:45:15+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -54,7 +54,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-18T23:55:07+00:00",
+      "verifiedAt": "2026-12-19T03:45:09+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -73,7 +73,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-18T23:55:13+00:00",
+      "verifiedAt": "2026-12-19T03:45:13+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -92,7 +92,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-18T23:55:11+00:00",
+      "verifiedAt": "2026-12-19T03:45:12+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -111,7 +111,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-18T23:55:09+00:00",
+      "verifiedAt": "2026-12-19T03:45:10+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -140,7 +140,7 @@
       "title": "Postuler à l'offre Enseignant(e) Anglais - Dieulefit (26) - L0422 (H/F) - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VWjRHVHlhUTloUXBTOEVHc1JyNTFVb1B2STJRNWJaTzBsVERNWEZQQkxlZzgzNGQ4ZTc3MFRTa210TVJkbnZ2RTFJb0lmbEFDNUZaTERxQlVwSGIwejcwZWJQaDU3aG55UE53RFlwM0o1cUk?oc=5",
-      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-23",
       "deadline": "",
@@ -259,6 +259,25 @@
       "publishedAt": "2026-11-19",
       "deadline": "",
       "isNew": false,
+      "isOpen": true,
+      "source": "Google Actualités",
+      "publisherUrl": "https://candidat.francetravail.fr",
+      "verificationStatus": "non_verifie",
+      "verifiedAt": "",
+      "verifiedUrl": "",
+      "verificationNote": "Vérifier la source originale."
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yVUNuUEw1N05WZjR3eXlzczhPMEZ2NU1hOFJucDc5akxOSXMzUFIxMFcxWTBFWm1RS1h6MU1GR3ROOWRKUXNiUmN1eVEzT2loUUV1XzZjc3FFZkxLVllEN2llTm5LTUhMTFpBdVAySUxsUVk?oc=5",
+      "category": "cdi",
+      "title": "Offre d'emploi Professeur(e) d'anglais en école primaire (H/F) - 75 - PARIS - 216PSSF - France Travail",
+      "organization": "France Travail",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yVUNuUEw1N05WZjR3eXlzczhPMEZ2NU1hOFJucDc5akxOSXMzUFIxMFcxWTBFWm1RS1h6MU1GR3ROOWRKUXNiUmN1eVEzT2loUUV1XzZjc3FFZkxLVllEN2llTm5LTUhMTFpBdVAySUxsUVk?oc=5",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "location": "France",
+      "publishedAt": "2026-11-18",
+      "deadline": "",
+      "isNew": true,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -822,7 +841,7 @@
   "searchStatus": {
     "feedsConfigured": 15,
     "feedsSucceeded": 15,
-    "resultsFoundThisRun": 8,
+    "resultsFoundThisRun": 10,
     "l3PagesChecked": 5,
     "l3StatusCounts": {
       "source_officielle_accessible_statut_a_confirmer": 5,
