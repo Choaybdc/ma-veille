@@ -35,7 +35,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-28T03:04:12+00:00",
+      "verifiedAt": "2026-12-28T11:25:23+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -54,7 +54,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-28T03:04:14+00:00",
+      "verifiedAt": "2026-12-28T11:25:25+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -73,7 +73,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-28T03:04:16+00:00",
+      "verifiedAt": "2026-12-28T11:25:26+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -92,7 +92,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-28T03:04:18+00:00",
+      "verifiedAt": "2026-12-28T11:25:28+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -111,7 +111,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2026-12-28T03:04:20+00:00",
+      "verifiedAt": "2026-12-28T11:25:29+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -596,7 +596,7 @@
       "title": "Offre d'emploi Enseignant d'Anglais (H/F) - 69 - Lyon 8e Arrondissement - 215VTFH - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wTHVqaVA4TFZIMEN4ZktHSzctMEphVHdQc3ItZTdfc3padlRBa2E2Ny1obHdXZUNMWHRxUmUzQ2tINVJJdmIwaVY3MEg2RExNTFFTVmQzbjloU09tZ2RsbG92aDRnMnRMb0VSMU9KRVF3OEE?oc=5",
-      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-02",
       "deadline": "",
@@ -688,8 +688,8 @@
   ],
   "searchStatus": {
     "feedsConfigured": 15,
-    "feedsSucceeded": 15,
-    "resultsFoundThisRun": 7,
+    "feedsSucceeded": 14,
+    "resultsFoundThisRun": 6,
     "l3PagesChecked": 5,
     "l3StatusCounts": {
       "source_officielle_accessible_statut_a_confirmer": 5,
