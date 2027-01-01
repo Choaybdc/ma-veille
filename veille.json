@@ -87,7 +87,7 @@
       "location": "France",
       "publishedAt": "2026-12-28",
       "deadline": "",
-      "isNew": true,
+      "isNew": false,
       "isOpen": true,
       "source": "Google Actualités",
       "publisherUrl": "https://candidat.francetravail.fr",
@@ -130,7 +130,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-01T12:08:00+00:00",
+      "verifiedAt": "2027-01-01T19:50:06+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -149,7 +149,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-01T12:08:01+00:00",
+      "verifiedAt": "2027-01-01T19:50:08+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -168,7 +168,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-01T12:08:03+00:00",
+      "verifiedAt": "2027-01-01T19:50:10+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -187,7 +187,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-01T12:08:04+00:00",
+      "verifiedAt": "2027-01-01T19:50:12+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -206,7 +206,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-01T12:08:06+00:00",
+      "verifiedAt": "2027-01-01T19:50:13+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -216,7 +216,7 @@
       "title": "Offre d'emploi Professeur d'anglais (H/F) - 971 - Deshaies - 217DMXT - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fdDBkZ3duaGh1RHNvazM3TUZoaVdEMzB2VEhEODRuZG1nOTgtZW1XVkkzQnIzWnVfRFJuRDlfNkFhQ2d6X01nbFpQT3ZQMnRCd0o5NzZhdGlYTTFfbHJ1SG5EM1JFUE1oREd6MEJfNkZFZDg?oc=5",
-      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
       "location": "France",
       "publishedAt": "2026-12-02",
       "deadline": "",
@@ -596,7 +596,7 @@
       "title": "Offre d'emploi Professeur/e suppléant en anglais (H/F) - 17 - Royan - 216GTHH - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQnNNSS1rWkRseGJMbC0wSFVNYXBmQUZBb25na3pXZC1GdllNa1Q3eGZ3c2Q2b0tZNW50NUdNdWlqYWlaXzlRRHpzQjJXRWFmU053RzBUQk55QTBORVJOT2Q1RGk2Zm16Q3lnVXZYX0x1Ym8?oc=5",
-      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
       "location": "France",
       "publishedAt": "2026-11-10",
       "deadline": "",
@@ -726,7 +726,7 @@
   ],
   "searchStatus": {
     "feedsConfigured": 15,
-    "feedsSucceeded": 14,
+    "feedsSucceeded": 15,
     "resultsFoundThisRun": 10,
     "l3PagesChecked": 5,
     "l3StatusCounts": {
