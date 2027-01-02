@@ -2,12 +2,31 @@
   "updatedAt": "2027-01-02",
   "items": [
     {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Yb1AzdUF0WlBGaWVUZWEyRDVtZEpjUjlScU41SXdtYy1SWjNMbG00bXJZU0xneGtzMG5TQjBhaDhsT1pkX1FfaXU2RHdEbnJTaGRrNDlMTVdaSzdKQmhKbURMdUdtY3hjRzhLYWhXZ1Nyckk?oc=5",
+      "category": "cdi",
+      "title": "Offre d'emploi Enseignant Anglais (H/F) - Sud Haute-Marne (52) - L0422 - 52 - Langres - 217KPHW - France Travail",
+      "organization": "France Travail",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Yb1AzdUF0WlBGaWVUZWEyRDVtZEpjUjlScU41SXdtYy1SWjNMbG00bXJZU0xneGtzMG5TQjBhaDhsT1pkX1FfaXU2RHdEbnJTaGRrNDlMTVdaSzdKQmhKbURMdUdtY3hjRzhLYWhXZ1Nyckk?oc=5",
+      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "location": "France",
+      "publishedAt": "2027-01-01",
+      "deadline": "",
+      "isNew": true,
+      "isOpen": true,
+      "source": "Google Actualités",
+      "publisherUrl": "https://candidat.francetravail.fr",
+      "verificationStatus": "non_verifie",
+      "verifiedAt": "",
+      "verifiedUrl": "",
+      "verificationNote": "Vérifier la source originale."
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yam5nR2JFdlBVa0RPZ253YkZLdld4djJPc3FXWTNvTkQwZ2htZVNvMUFkNnIxUmZ4WEp2bWxtT1ZHV3dPdDVaNFh2MmdSeEFHc281amU3aDlnTVBCenhFOVFKUG9hNWliMk85NzZ5ekN6RTVLOURUUGVGMlA4NFU?oc=5",
       "category": "cdi",
       "title": "Offres d'emploi Professeur d'anglais - Enseignement et formation - France Travail",
       "organization": "France Travail",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yam5nR2JFdlBVa0RPZ253YkZLdld4djJPc3FXWTNvTkQwZ2htZVNvMUFkNnIxUmZ4WEp2bWxtT1ZHV3dPdDVaNFh2MmdSeEFHc281amU3aDlnTVBCenhFOVFKUG9hNWliMk85NzZ5ekN6RTVLOURUUGVGMlA4NFU?oc=5",
-      "conditions": "Vérifier le contrat, l'éligibilité et la date limite sur la source originale.",
+      "conditions": "Annonce repérée par une recherche ciblée CDI ; vérifier le contrat exact, l'éligibilité et l'ouverture sur la source originale.",
       "location": "France",
       "publishedAt": "2026-12-30",
       "deadline": "",
@@ -130,7 +149,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-02T01:03:18+00:00",
+      "verifiedAt": "2027-01-02T07:43:28+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -149,7 +168,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-02T01:03:21+00:00",
+      "verifiedAt": "2027-01-02T07:43:30+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -168,7 +187,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-02T01:03:23+00:00",
+      "verifiedAt": "2027-01-02T07:43:32+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -187,7 +206,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-02T01:03:25+00:00",
+      "verifiedAt": "2027-01-02T07:43:34+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
@@ -206,7 +225,7 @@
       "source": "Google Actualités",
       "publisherUrl": "https://www.cnam.fr",
       "verificationStatus": "source_officielle_accessible_statut_a_confirmer",
-      "verifiedAt": "2027-01-02T01:03:27+00:00",
+      "verifiedAt": "2027-01-02T07:43:36+00:00",
       "verifiedUrl": "https://www.cnam.fr",
       "verificationNote": "Site de l'organisme accessible ; la page précise de la formation et le calendrier de candidature restent à confirmer."
     },
